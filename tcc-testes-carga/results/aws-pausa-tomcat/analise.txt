@@ -1,0 +1,18 @@
+
+=== AWS-PAUSA-TOMCAT  (preço/h app+banco: US$ 0.59462)
+ VUs rod    req  err%   P90   P95   P99  média   req/s  dur(s)  US$/1k req
+10000   1 150000  0.00  7537 14380 17501 1975.4   253.7   591.3    0.000651
+10000   2 150000  0.00  7755 14584 17094 1988.4   252.8   593.3    0.000653
+10000   3 150000  0.00  8056 13949 16107 1959.4   256.7   584.4    0.000644
+10000 méd 450000  0.00  7783 14304 16901 1974.4   254.4   589.6    0.000649
+     CV%                2.7   1.9   3.5    0.6     0.6
+
+P95 por endpoint (ms, média das rodadas):
+endpoint                     10000 VUs
+01 GET /api/dashboard            16100
+02 GET /api/subjects             16072
+03 GET /api/sessions             11315
+04 GET /api/stats/summary          532
+05 POST /api/sessions             9709
+
+CSV: results/aws-pausa-tomcat/resumo.csv

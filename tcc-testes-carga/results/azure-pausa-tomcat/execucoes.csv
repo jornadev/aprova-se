@@ -1,0 +1,4 @@
+provedor,rodada,usuarios,ciclos,requisicoes_jtl,erros,inicio,fim,duracao_s
+azure-pausa-tomcat,1,10000,3,150000,0,1793416225372,1793416915895,690.523
+azure-pausa-tomcat,2,10000,3,150000,0,1793417158709,1793417822582,663.873
+azure-pausa-tomcat,3,10000,3,150000,0,1793418065243,1793418740868,675.625

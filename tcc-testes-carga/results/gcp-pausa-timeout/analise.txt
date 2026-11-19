@@ -1,0 +1,16 @@
+
+=== GCP-PAUSA-TIMEOUT  (preço/h app+banco: US$ 0.52237)
+ VUs rod    req  err%   P90   P95   P99  média   req/s  dur(s)  US$/1k req
+10000   1 150000  0.00 140067 168013 192314 48826.9   117.8  1273.0    0.001231
+10000   2 150000  0.00 145953 176855 204945 48111.2   119.1  1259.4    0.001218
+10000   3 150000  0.00 141068 175041 201371 47316.1   119.7  1252.8    0.001212
+10000 méd 450000  0.00 142363 173303 199543 48084.7   118.9  1261.7    0.001221
+     CV%                1.8   2.2   2.7    1.3     0.7
+
+P95 por endpoint (ms, média das rodadas):
+endpoint                     10000 VUs
+01 GET /api/dashboard           194744
+02 GET /api/subjects            194918
+03 GET /api/sessions            142411
+04 GET /api/stats/summary        32823
+05 POST /api/sessions            94048

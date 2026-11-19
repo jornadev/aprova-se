@@ -1,0 +1,18 @@
+
+=== GCP-PAUSA-TOMCAT  (preço/h app+banco: US$ 0.52237)
+ VUs rod    req  err%   P90   P95   P99  média   req/s  dur(s)  US$/1k req
+10000   1 150000 57.97 60064 60068 63164 43608.5    51.6  1221.9    0.002812
+10000   2 150000 55.33 60064 60067 63151 42438.6    55.6  1205.1    0.002610
+10000   3 150000 55.52 60064 60069 63159 42643.1    55.2  1208.5    0.002628
+10000 méd 450000 56.27 60064 60068 63158 42896.8    54.1  1211.9    0.002683
+     CV%                0.0   0.0   0.0    1.2     3.3
+
+P95 por endpoint (ms, média das rodadas):
+endpoint                     10000 VUs
+01 GET /api/dashboard            60065
+02 GET /api/subjects             60064
+03 GET /api/sessions             60065
+04 GET /api/stats/summary        62118
+05 POST /api/sessions            61432
+
+CSV: results/gcp-pausa-tomcat/resumo.csv

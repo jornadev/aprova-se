@@ -1,0 +1,23 @@
+
+=== AWS-PAUSA  (preço/h app+banco: US$ 0.59462)
+ VUs rod    req  err%   P90   P95   P99  média   req/s  dur(s)  US$/1k req
+1000   1  15000  0.00    23    25    30    9.0    26.6   564.7    0.006218
+1000   2  15000  0.00    22    24    28    8.6    27.7   541.4    0.005961
+1000   3  15000  0.00    22    24    28    8.6    27.7   541.1    0.005959
+1000 méd  45000  0.00    22    24    29    8.8    27.3   549.1    0.006046
+     CV%                2.1   1.9   3.3    1.8     2.0
+5000   1  75000  0.00    27    33    44    9.7   131.7   569.5    0.001254
+5000   2  75000  0.00    27    33    45    9.8   135.8   552.2    0.001216
+5000   3  75000  0.00    27    33    46    9.9   135.8   552.2    0.001216
+5000 méd 225000  0.00    27    33    45    9.8   134.4   558.0    0.001229
+     CV%                0.0   0.0   1.8    0.7     1.4
+
+P95 por endpoint (ms, média das rodadas):
+endpoint                      1000 VUs  5000 VUs
+01 GET /api/dashboard               28        44
+02 GET /api/subjects                 4         4
+03 GET /api/sessions                 7         7
+04 GET /api/stats/summary            9        10
+05 POST /api/sessions                6         9
+
+CSV: results/aws-pausa/resumo.csv

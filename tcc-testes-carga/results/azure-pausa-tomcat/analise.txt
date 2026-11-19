@@ -1,0 +1,18 @@
+
+=== AZURE-PAUSA-TOMCAT  (preço/h app+banco: US$ 0.63300)
+ VUs rod    req  err%   P90   P95   P99  média   req/s  dur(s)  US$/1k req
+10000   1 150000  0.00 29426 41934 47259 8470.7   217.2   690.5    0.000809
+10000   2 150000  0.00 29070 40933 45202 7994.9   225.9   663.9    0.000778
+10000   3 150000  0.00 28679 41214 45601 8202.5   222.0   675.6    0.000792
+10000 méd 450000  0.00 29058 41360 46021 8222.7   221.7   676.7    0.000793
+     CV%                1.0   1.0   1.9    2.4     1.6
+
+P95 por endpoint (ms, média das rodadas):
+endpoint                     10000 VUs
+01 GET /api/dashboard            44823
+02 GET /api/subjects             44815
+03 GET /api/sessions             36168
+04 GET /api/stats/summary         9566
+05 POST /api/sessions            30134
+
+CSV: results/azure-pausa-tomcat/resumo.csv
