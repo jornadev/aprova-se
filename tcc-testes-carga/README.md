@@ -2,7 +2,6 @@
 
 Scripts e dados dos testes de carga do TCC "Análise comparativa de desempenho e custo de uma aplicação SaaS na AWS, Azure e Google Cloud" (Ciência da Computação, URI Santiago), de Henrique Jornada Martinuzzi e Gustavo Girardon dos Reis.
 
-A aplicação testada (Aprova-se, Spring Boot 3.2.5 + PostgreSQL 16) não está neste repositório.
 
 ## Testes
 - 1.000, 5.000 e 10.000 usuários virtuais simultâneos, com tempo de pensamento aleatório de 20 a 40 s após cada requisição.
